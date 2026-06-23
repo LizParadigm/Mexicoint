@@ -1,0 +1,20 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 23 jun. 2026, 00:54:51
+    Author     : La rana
+*/
+
+/*
+estilo para limpiar propiedades del estilo base-boton-icon en los botones copiar y ver/no-ver cv
+*/
+.limpiarBoton_copiar{
+-fx-pref-width:10px;
+    -fx-pref-height:10px;
+}
+.limpiarBoton_ver_no_ver{
+-fx-pref-width:15px;
+    -fx-pref-height:15px;
+}

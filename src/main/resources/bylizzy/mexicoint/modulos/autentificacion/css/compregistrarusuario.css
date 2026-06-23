@@ -1,0 +1,13 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+/* estilo */
+.boton-verificado{
+    -fx-background-color:#9DC99D;
+}
+
+/* efecto */
+.boton-verificado:hover{
+    -fx-background-color:#7FC97F;
+}
